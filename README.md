@@ -3,6 +3,9 @@ Sortynator
 
 Sortynator is a simple file organizing tool that sorts files based on their extensions into folders, making it easier to organize your files. (made for people like me who is lazy to organize files by themselves)
 
+> [!CAUTION]
+> This project is no longer maintained. It was replaced by [facade](https://github.com/tensake/facade).
+
 Usage
 -----
 
